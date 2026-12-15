@@ -1,6 +1,6 @@
 # Yuchen Luo · Personal Homepage
 
-浅蓝与白色的简约学术主页模板。主页为静态 HTML，直接兼容 GitHub Pages，无需安装 Jekyll 或前端依赖。独立的 **Beyond Research** 页面包含 Belial（贝利亚）的介绍和十二张照片组成的相册及一段视频，并展示 Kyokushin Karate 的训练经历；CSSA@UoM 栏目介绍技术服务、行前会组织与 AI / IT 社区分享经历。
+浅蓝与白色的简约学术主页模板。主页为静态 HTML，直接兼容 GitHub Pages，无需安装 Jekyll 或前端依赖。独立的 **Beyond Research** 页面包含 Belial（贝利亚）的介绍和十七张照片组成的相册及一段视频，并展示 Kyokushin Karate 的训练经历；CSSA@UoM 栏目介绍技术服务、行前会组织与 AI / IT 社区分享经历。
 
 仓库：<https://github.com/BlodyH/blodyh.github.io>
 
@@ -87,7 +87,7 @@ node scripts/build-homepage.mjs
 }
 ```
 
-Belial 的照片放在 `assets/belial/`。每张照片包含完整 WebP 和 `-thumb.webp` 缩略图；相册配置的 `src`、`thumbnail`、`alt`、`caption` 与 `position` 分别控制完整图片、缩略图、无障碍描述、图注及缩略图的取景位置。第一张照片作为主图，其余十一张收纳在单行横向滚动相册中，支持触摸滑动、触控板滚动、左右按钮和相册区域方向键。所有十二张都可点击放大，支持前后切换、方向键、Esc 关闭与焦点返回；关闭 JavaScript 时仍可直接打开图片。
+Belial 的照片放在 `assets/belial/`。每张照片包含完整 WebP 和 `-thumb.webp` 缩略图；相册配置的 `src`、`thumbnail`、`alt`、`caption` 与 `position` 分别控制完整图片、缩略图、无障碍描述、图注及缩略图的取景位置。第一张照片作为主图，其余十六张收纳在单行横向滚动相册中，支持触摸滑动、触控板滚动、左右按钮和相册区域方向键。所有十七张都可点击放大，支持前后切换、方向键、Esc 关闭与焦点返回；关闭 JavaScript 时仍可直接打开图片。
 
 当前主图为 “My favourite passenger.”，即坐在车内、吐着舌头微笑的照片。新增的三张照片保留原始画面，仅转换为适合网页的 WebP；原主图保留在滚动相册中。视频通过相册项的 `video` 对象配置，包含 `src`、`poster`、`title`、`caption`、`width`、`height`。视频保存在 `assets/belial/belial-playing.mp4`，封面取自视频本身；使用 H.264 / AAC、原生播放控件和手机内联播放，点击后播放。原始 MOV 未修改。
 

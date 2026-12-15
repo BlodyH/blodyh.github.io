@@ -324,6 +324,41 @@
             "caption": "Out and about together.",
             "alt": "Belial being carried outside on a sunny day, looking towards the camera.",
             "position": "50% 52%"
+          },
+          {
+            "src": "assets/belial/belial-13.webp",
+            "thumbnail": "assets/belial/belial-13-thumb.webp",
+            "caption": "A little patch of sunshine.",
+            "alt": "Belial looking up while sitting in a patch of sunlight indoors.",
+            "position": "50% 6%"
+          },
+          {
+            "src": "assets/belial/belial-14.webp",
+            "thumbnail": "assets/belial/belial-14-thumb.webp",
+            "caption": "A good hair day.",
+            "alt": "Belial sitting on grey carpet with his coat tousled and his ears perked up.",
+            "position": "50% 28%"
+          },
+          {
+            "src": "assets/belial/belial-15.webp",
+            "thumbnail": "assets/belial/belial-15-thumb.webp",
+            "caption": "Watching the city lights.",
+            "alt": "Belial sitting in profile by a window overlooking the city at night.",
+            "position": "50% 11%"
+          },
+          {
+            "src": "assets/belial/belial-16.webp",
+            "thumbnail": "assets/belial/belial-16-thumb.webp",
+            "caption": "An arm makes a good pillow.",
+            "alt": "A sleepy Belial in his blue harness resting his head against my sleeve in the car.",
+            "position": "50% 50%"
+          },
+          {
+            "src": "assets/belial/belial-17.webp",
+            "thumbnail": "assets/belial/belial-17-thumb.webp",
+            "caption": "Belial and his two Westie siblings, all from the same breeder.",
+            "alt": "Three white West Highland Terriers greeting one another on the grass.",
+            "position": "50% 47%"
           }
         ],
         "video": {
