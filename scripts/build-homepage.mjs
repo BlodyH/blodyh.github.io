@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
@@ -5,6 +6,8 @@ import path from 'node:path';
 // The generated pages are committed, so GitHub Pages needs no build step.
 const root = fileURLToPath(new URL('../', import.meta.url));
 const data = JSON.parse(await readFile(path.join(root, 'homepage.json'), 'utf8'));
+const stylesheet = await readFile(path.join(root, 'assets/css/personal.css'));
+const stylesheetVersion = createHash('sha256').update(stylesheet).digest('hex').slice(0, 12);
 const profile = data.profile;
 const escape = (value = '') => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[c]));
 const safeUrl = (value) => {
@@ -172,7 +175,7 @@ function render(isBeyond = false) {
   <meta property="og:description" content="${escape(description)}">
   <title>${escape(title)}</title>
   <link rel="icon" href="${prefix}assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="${prefix}assets/css/personal.css">
+  <link rel="stylesheet" href="${prefix}assets/css/personal.css?v=${stylesheetVersion}">
   <script src="${prefix}assets/js/personal.js" defer></script>
 </head>
 <body class="${isBeyond ? 'beyond-page' : 'home-page'}">
