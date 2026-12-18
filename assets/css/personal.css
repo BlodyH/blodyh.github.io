@@ -89,10 +89,12 @@ h3 { font-size: 17px; font-weight: 600; line-height: 1.5; }
 .empty-mark { width: 21px; height: 25px; border: 1px solid #a6bdce; border-radius: 2px; margin-top: 2px; position: relative; flex-shrink: 0; }
 .empty-mark::before, .empty-mark::after { content: ''; position: absolute; height: 1px; width: 10px; background: #a6bdce; top: 8px; left: 4px; }
 .empty-mark::after { top: 13px; width: 7px; }
-.publication-group + .publication-group { margin-top: 30px; padding-top: 26px; border-top: 1px solid var(--line); }
-.publication-group-title { font-size: 15px; font-weight: 600; color: var(--blue); margin-bottom: 19px; }
-.publication-list { display: grid; gap: 25px; }
-.publication h4 { font-size: 17px; font-weight: 600; line-height: 1.65; }
+.publication-group + .publication-group { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--line); }
+.publication-group-title { font-size: 15px; font-weight: 600; color: var(--blue); margin-bottom: 13px; }
+.publication-list { display: grid; gap: 17px; }
+.publication h4 { font-size: 17px; font-weight: 600; line-height: 1.55; }
+.publication-title { line-height: 1.55; text-wrap: balance; }
+.publication-title h4 { display: inline; }
 .submission-status { font-size: 13px; color: var(--muted); font-weight: 400 !important; }
 .manuscript { align-items: baseline; }
 .manuscript .publication-label { padding-top: 0; }
@@ -103,9 +105,8 @@ h3 { font-size: 17px; font-weight: 600; line-height: 1.5; }
 .publication-label { font-size: 14px; color: var(--blue); line-height: 1.7; padding-top: 2px; }
 .publication-label span { display: block; }
 .publication-label span:first-child { font-weight: 600; }
-.publication .authors, .publication-note { color: var(--muted); font-size: 15px; margin-top: 6px; }
-.paper-links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
-.paper-links a { font-size: 14px; }
+.publication .authors, .publication-note { color: var(--muted); font-size: 15px; line-height: 1.65; margin-top: 4px; }
+.paper-links a { display: inline-flex; align-items: center; gap: 4px; margin-inline-start: 8px; font-size: 14px; white-space: nowrap; }
 .paper-links .icon { width: 12px; height: 12px; }
 .timeline { display: grid; gap: 24px; }
 .timeline li { display: grid; grid-template-columns: 142px minmax(0, 1fr); gap: 18px; }

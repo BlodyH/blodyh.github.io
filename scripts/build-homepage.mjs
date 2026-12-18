@@ -41,7 +41,10 @@ function renderPublication(paper) {
     return `<li class="publication manuscript"><div class="publication-label"><span class="submission-status">Under review</span></div><div><h4>${title}</h4></div></li>`;
   }
   const authors = escape(paper.authors).replaceAll(escape(profile.name), `<strong>${escape(profile.name)}</strong>`);
-  return `<li class="publication"><div class="publication-label"><span>${escape(paper.venue)}</span><span>${escape(paper.year)}</span></div><div><h4>${title}</h4>${paper.authors ? `<p class="authors">${authors}</p>` : ''}${paper.note ? `<p class="publication-note">${escape(paper.note)}</p>` : ''}${paper.links?.length ? `<div class="paper-links">${paper.links.map(link => `<a href="${safeUrl(link.url)}">${escape(link.label)} ${icon('arrow')}</a>`).join('')}</div>` : ''}</div></li>`;
+  const links = paper.links?.length
+    ? ` <span class="paper-links">${paper.links.map(link => `<a href="${safeUrl(link.url)}">${escape(link.label)} ${icon('arrow')}</a>`).join(' ')}</span>`
+    : '';
+  return `<li class="publication"><div class="publication-label"><span>${escape(paper.venue)}</span><span>${escape(paper.year)}</span></div><div><div class="publication-title"><h4>${title}</h4>${links}</div>${paper.authors ? `<p class="authors">${authors}</p>` : ''}${paper.note ? `<p class="publication-note">${escape(paper.note)}</p>` : ''}</div></li>`;
 }
 function publications() {
   if (!data.publications.length) return empty('Publication list coming soon', 'Paper details and links will be added here.');
