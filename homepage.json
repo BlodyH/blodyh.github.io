@@ -40,17 +40,50 @@
     {
       "title": "Robust Preference Alignment under Shifting Preference Distributions",
       "group": "llm-robustness",
-      "status": "under-review"
+      "status": "accepted",
+      "authors": "Yuchen Luo, Paul Montague, Andrew Craig Cullen, Peiyu Yang, Amardeep Kaur, Sarah Erfani",
+      "venue": "ICLR",
+      "year": "2027",
+      "url": "https://openreview.net/forum?id=X1q8AF6kiW",
+      "note": "Accepted.",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=X1q8AF6kiW"
+        }
+      ]
     },
     {
       "title": "Trigger Isolation: Decomposing Triggers and Targets for LLM Backdoor Purification",
       "group": "llm-robustness",
-      "status": "under-review"
+      "status": "accepted",
+      "authors": "Xingjian Jiang, Yipeng Mou, Haoming Li, Yuchen Luo, Feng Liu",
+      "venue": "ICLR",
+      "year": "2027",
+      "url": "https://openreview.net/forum?id=TXG8geevv1",
+      "note": "Accepted.",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=TXG8geevv1"
+        }
+      ]
     },
     {
       "title": "Can Language Represent Semantic Variation? A Semantic Basis for VLM Robustness Audits",
       "group": "llm-robustness",
-      "status": "under-review"
+      "status": "accepted",
+      "authors": "Peiyu Yang, Andrew Craig Cullen, Feng Liu, Yuchen Luo, Paul Montague, Amardeep Kaur, Christopher Leckie, Sarah Erfani",
+      "venue": "ICLR",
+      "year": "2027",
+      "url": "https://openreview.net/forum?id=FOQO99yuux",
+      "note": "Accepted.",
+      "links": [
+        {
+          "label": "OpenReview",
+          "url": "https://openreview.net/forum?id=FOQO99yuux"
+        }
+      ]
     },
     {
       "title": "StrideDiffusion: Accelerating Diffusion Models for Time-Series Generation",
